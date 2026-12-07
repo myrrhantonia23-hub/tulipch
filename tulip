@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>digital anniv gift</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background: linear-gradient(#dceeff, #f5f9ff);
+            font-family: Georgia, serif;
+            overflow: hidden;
+        }
+
+        .flower {
+            position: relative;
+            width: 180px;
+            height: 300px;
+            animation: sway 3s ease-in-out infinite;
+            transform-origin: bottom center;
+        }
+
+        .stem {
+            position: absolute;
+            width: 9px;
+            height: 175px;
+            background: #398052;
+            left: 85px;
+            top: 105px;
+            border-radius: 10px;
+        }
+
+        .petal {
+            position: absolute;
+            width: 65px;
+            height: 120px;
+            background: linear-gradient(#91c8ff, #2765c5);
+            border-radius: 50% 50% 45% 45%;
+            top: 15px;
+        }
+
+        .petal.left {
+            left: 27px;
+            transform: rotate(-25deg);
+        }
+
+        .petal.right {
+            right: 27px;
+            transform: rotate(25deg);
+        }
+
+        .petal.center {
+            left: 57px;
+            top: 0;
+            height: 130px;
+            z-index: 2;
+            background: linear-gradient(#b5d9ff, #3475d1);
+        }
+
+        .leaf {
+            position: absolute;
+            width: 85px;
+            height: 35px;
+            background: #398052;
+            border-radius: 100% 0 100% 0;
+            top: 205px;
+        }
+
+        .leaf.left {
+            left: 5px;
+            transform: rotate(15deg);
+        }
+
+        .leaf.right {
+            right: 0;
+            transform: rotate(65deg) scaleX(-1);
+        }
+
+        .message {
+            margin-top: 5px;
+            text-align: center;
+            color: #24518a;
+            animation: appear 2s ease-in-out;
+        }
+
+        .message h2 {
+            font-size: 25px;
+            margin-bottom: 8px;
+        }
+
+        .message p {
+            font-size: 16px;
+            color: #52749c;
+        }
+
+        @keyframes sway {
+            0%, 100% {
+                transform: rotate(-5deg);
+            }
+            50% {
+                transform: rotate(5deg);
+            }
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="flower">
+        <div class="stem"></div>
+        <div class="leaf left"></div>
+        <div class="leaf right"></div>
+
+        <div class="petal left"></div>
+        <div class="petal right"></div>
+        <div class="petal center"></div>
+    </div>
+
+    <div class="message">
+        <h2>happy 1st anniv : D</h2>
+    </div>
+
+</body>
+</html>
